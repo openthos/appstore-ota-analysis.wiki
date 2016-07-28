@@ -120,26 +120,132 @@
 为新来工程师，讲解后端的细节并讨论，对代码进行修改优化。其中也参与了客户端的一些功能的讨论。
 </td>
 </tr>
+</table>
+
+<table>
+<tr>
+<td rowspan=10>薛海龙</td>
+</tr>
+
+<tr>
+<td>2016-05-12</td>
+<td>2016-05-20</td>
+<td>调研AppStore，确定可用的Demo源码，修改Client端并成功运行</td>
+</tr>
+
+<tr>
+<td>2016-05-23</td>
+<td>2016-05-27</td>
+<td>调研AppStore Server端的开发，学习mysql的基本操作，并尝试把Server端搭起来</td>
+</tr>
+
+<tr>
+<td>2016-05-30</td>
+<td>2016-06-03</td>
+<td>Client端和Server端实现交互，可以从Server下载App</td>
+</tr>
 
 
+<tr>
+<td>2016-06-06</td>
+<td>2016-06-10</td>
+<td>实现在openthos的真机上调试App，修改Client端的主界面</td>
+</tr>
 
+<tr>
+<td>2016-06-13</td>
+<td>2016-06-17</td>
+<td>解决下载多个App无法安装的Bug，修改App的评论界面</td>
+</tr>
+
+<tr>
+<td>2016-06-20</td>
+<td>2016-06-24</td>
+<td>分析下载App的过程，实现App详情界面的下载功能</td>
+</tr>
+
+<tr>
+<td>2016-06-27</td>
+<td>2016-07-01</td>
+<td>App详情界面的图标和正在下载App的图标可以动态显示</td>
+</tr>
+
+<tr>
+<td>2016-07-04</td>
+<td>2016-07-15</td>
+<td>分析进度条的显示功能；在主界面添加进度条，下载完成之后可以直接安装</td>
+</tr>
+
+<tr>
+<td>2016-07-18</td>
+<td>2016-07-29</td>
+<td>修改游戏和软件不同风格的界面，分析下载历史的图片不能动态显示的问题，完成AppStore的需求和设计文档</td>
+</tr>
 
 </table>
 
+<table>
+<tr>
+<td  rowspan=10> 余康</td>
+</tr>
+
+<tr>
+<td>2016-06-25</td>
+<td>2016-07-01</td>
+<td>（1）安装和熟悉app客户端的代码。（2）完成进度显示的分析。</td>
+</tr>
+
+<tr>
+<td>2016-07-02</td>
+<td>2016-07-08</td>
+<td>1（1）新增OTA更新下载的功能。（2）新增OTA更新的界面</td>
+</tr>
+
+<tr>
+<td>2016-07-09</td>
+<td>2016-07-15</td>
+<td>（1）完成对单个app评论功能的实现（根据评论的时间排序）、（2）实现评论的滚动浏览、（3）完成app_store首页的修改</td>
+</tr>
+
+<tr>
+<td>2016-07-16</td>
+<td>2016-07-22</td>
+<td>（1）完成对下载的进度百分比显示、（2）完成OTA的下载、更新、重启的功能、（3）app详细信息页面的修改、（4）修复部分BUG</td>
+</tr>
+
+<tr>
+<td>2016-07-23</td>
+<td>2016-07-29</td>
+<td>（1）完成appstore的需求文档和设计文档（2）参与完成对appstore的项目详述和工作总结（3）与工程师完成对appstore的任务交接</td>
+</tr>
+
+</table>
+
+
+
 # 设计实现
 
-请按以下步骤依次进行。
+[客户端详情](https://github.com/openthos/display-analysis/blob/master/repo/AppStore%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3.pdf)
 
-## 构建 && 安装
+[服务端详情](https://github.com/openthos/customized-android-analysis/blob/master/AppStoreServer/README.md)
 
-请查看：[BUILDING.md](https://github.com/openthos/printer-analysis/blob/master/doc/zh/BUILDING.md)
-
-## 制作CUPS数据包
-
-请查看：[MAKING_A_CUPS_COMPONENT.md](https://github.com/openthos/printer-analysis/blob/master/doc/zh/MAKING_A_CUPS_COMPONENT.md)
-
-## 开发打印程序
-
-请查看：[APP.md](https://github.com/openthos/printer-analysis/blob/master/doc/zh/APP.md)
+[OTA详情](https://github.com/openthos/customized-android-analysis/blob/master/AppStoreServer/ota.md)
 
 # 存在问题
+
+### 服务端
+
+一，代码组织和表的设计问题
+
+   * 代码分层不清晰
+   * 数据表的设计有不需要的多余字段
+
+二，App存放目录结构问题
+
+   * App存放的文件夹名称为AppID ，会造成频繁操作数据库。
+    
+三，OTA版本检测问题
+
+   * 版本号的组织形式
+   * 版本号在系统中的位置 
+
