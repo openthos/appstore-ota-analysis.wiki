@@ -222,7 +222,6 @@
 </table>
 
 
-
 # 设计实现
 
 [客户端详情](https://github.com/openthos/display-analysis/blob/master/repo/AppStore%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3.pdf)
