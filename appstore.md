@@ -121,6 +121,9 @@
 </td>
 </tr>
 
+
+
+
 </table>
 
 # 设计实现
@@ -138,3 +141,5 @@
 ## 开发打印程序
 
 请查看：[APP.md](https://github.com/openthos/printer-analysis/blob/master/doc/zh/APP.md)
+
+# 存在问题
