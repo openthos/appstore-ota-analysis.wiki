@@ -227,9 +227,9 @@
 
 [客户端详情](https://github.com/openthos/display-analysis/blob/master/repo/AppStore%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3.pdf)
 
-[服务端详情](https://github.com/openthos/customized-android-analysis/blob/master/AppStoreServer/README.md)
+[服务端详情](https://github.com/openthos/appstore-ota-analysis/blob/master/Server/README.md)
 
-[OTA详情](https://github.com/openthos/customized-android-analysis/blob/master/AppStoreServer/ota.md)
+[OTA详情](https://github.com/openthos/appstore-ota-analysis/blob/master/Server/OTA.md)
 
 # 存在问题
 
